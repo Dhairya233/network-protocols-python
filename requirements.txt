@@ -1,5 +1,5 @@
 # netlab itself needs only the standard library. These are for development: tests, linting and security checks.
-pytest>=8
+pytest>=9.2.0
 pytest-cov>=5
 ruff>=0.6
 bandit>=1.7
