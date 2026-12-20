@@ -181,7 +181,7 @@ tests/test_netlab.py
 scripts/record_demo.py   regenerates docs/demo.svg from the real commands
 docs/demo.svg
 pyproject.toml           project metadata, pytest, coverage and ruff settings
-.github/                 CI (Python 3.10, 3.12, 3.13), CodeQL, Dependabot
+.github/                 CI (Python 3.10, 3.12, 3.13), CodeQL
 ```
 
 ## Design decisions and what I learned
